@@ -8,7 +8,7 @@ Tenho experiência prática com projetos próprios e venho aprimorando continuam
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## 🛠️ Tecnologias e Ferramentas.
 
 <div align="center">
 
